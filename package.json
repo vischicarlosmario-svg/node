@@ -1,0 +1,17 @@
+{
+  "name": "conce",
+  "version": "1.0.0",
+  "description": "concepto nodejs",
+  "keywords": [
+    "modulo",
+    "conceptos",
+    "comandos"
+  ],
+  "license": "ISC",
+  "author": "Vischi Carlos Mario",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
